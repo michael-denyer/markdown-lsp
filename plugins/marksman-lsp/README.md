@@ -23,7 +23,7 @@ marksman --version
 From inside Claude Code:
 
 ```text
-/plugin marketplace add michael-denyer/marksman-lsp-cc-plugin
+/plugin marketplace add michael-denyer/markdown-lsp
 /plugin install marksman-lsp@marksman-lsp-cc-plugin
 ```
 

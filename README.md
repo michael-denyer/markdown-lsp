@@ -13,7 +13,7 @@ Markdown — as a drop-in LSP for Claude Code.
 ## Install
 
 ```text
-/plugin marketplace add michael-denyer/marksman-lsp-cc-plugin
+/plugin marketplace add michael-denyer/markdown-lsp
 /plugin install marksman-lsp@marksman-lsp-cc-plugin
 ```
 
@@ -44,7 +44,9 @@ Release Please watches `main` and opens a *"chore: release x.y.z"* PR that
 accumulates unreleased changes. Merging that PR tags the release, publishes a
 GitHub Release, updates [`CHANGELOG.md`](./CHANGELOG.md), and propagates the
 version into `plugins[0].version` in
-[`.claude-plugin/marketplace.json`](./.claude-plugin/marketplace.json).
+[`.claude-plugin/marketplace.json`](./.claude-plugin/marketplace.json) and
+`version` in
+[`plugins/marksman-lsp/.claude-plugin/plugin.json`](./plugins/marksman-lsp/.claude-plugin/plugin.json).
 
 ## License
 

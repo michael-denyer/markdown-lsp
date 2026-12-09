@@ -11,7 +11,7 @@ server — into Claude Code's built-in LSP integration, giving Claude document
 outline, heading / wiki-link / cross-file navigation, find-references, and
 hover for `.md` / `.markdown` files.
 
-Sibling repo, same shape: `pyrefly-lsp-cc-plugin`.
+Sibling repo, same shape: `pyrefly-lsp`.
 
 ## Layout (what lives where)
 
@@ -56,8 +56,9 @@ Automated via [Release Please](https://github.com/googleapis/release-please).
   (major). `chore:` / `docs:` / `ci:` do not release.
 - Release Please opens an accumulating "chore: release x.y.z" PR. Merging it
   tags, creates a GitHub Release, writes `CHANGELOG.md`, and propagates the
-  version into `plugins[0].version` via the JSONPath updater in
-  [release-please-config.json](./release-please-config.json).
+  version into `plugins[0].version` in `.claude-plugin/marketplace.json` and
+  `version` in `plugins/marksman-lsp/.claude-plugin/plugin.json` via the
+  JSONPath updaters in [release-please-config.json](./release-please-config.json).
 - Current version tracked in
   [.release-please-manifest.json](./.release-please-manifest.json).
 - The action is pinned by SHA (see
