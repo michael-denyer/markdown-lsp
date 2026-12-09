@@ -1,0 +1,10 @@
+{
+  "marksman": {
+    "command": "${CLAUDE_PLUGIN_ROOT}/bin/marksman-lsp",
+    "args": [],
+    "extensionToLanguage": {
+      ".md": "markdown",
+      ".markdown": "markdown"
+    }
+  }
+}

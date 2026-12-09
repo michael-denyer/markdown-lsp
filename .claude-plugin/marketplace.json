@@ -19,18 +19,7 @@
         "url": "https://github.com/michael-denyer"
       },
       "source": "./plugins/marksman-lsp",
-      "category": "development",
-      "strict": false,
-      "lspServers": {
-        "marksman": {
-          "command": "${CLAUDE_PLUGIN_ROOT}/bin/marksman-lsp",
-          "args": [],
-          "extensionToLanguage": {
-            ".md": "markdown",
-            ".markdown": "markdown"
-          }
-        }
-      }
+      "category": "development"
     }
   ]
 }
