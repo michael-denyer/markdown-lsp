@@ -12,7 +12,7 @@
     {
       "name": "marksman-lsp",
       "description": "Markdown language server (Marksman) — document outline, heading/wiki-link navigation, and cross-file references",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Michael Denyer",
         "email": "97485362+michael-denyer@users.noreply.github.com",
