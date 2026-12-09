@@ -13,7 +13,9 @@ concurrency:
 
 jobs:
   release-please:
-    runs-on: ubuntu-latest
+    name: Release Please
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
     permissions:
       contents: write # push the release branch, tag and GitHub release
       pull-requests: write # open and update the release PR
